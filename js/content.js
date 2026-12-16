@@ -90,8 +90,8 @@ window.CONTENT = {
       "difficulty": "Easy",
       "type": "mcq-single",
       "lockOptionOrder": true,
-      "scenario": "Adele, an 8-year-old girl, wants to help more at home and manage her daily tasks better.",
-      "stem": "Which of these is the most suitable task for Adele to do?",
+      "scenario": "Rani, an 8-year-old girl, wants to help more at home and manage her daily tasks better.",
+      "stem": "Which of these is the most suitable task for Rani to do?",
       "options": [
         "Fix the leaking tap in the kitchen",
         "Water the plants in the garden",
@@ -112,8 +112,8 @@ window.CONTENT = {
       "difficulty": "Medium",
       "type": "mcq-single",
       "lockOptionOrder": false,
-      "scenario": "Adele, an 8-year-old girl, wants to help more at home and manage her daily tasks better.",
-      "stem": "If Adele is choosing a task for herself, what should she consider first?",
+      "scenario": "Rani, an 8-year-old girl, wants to help more at home and manage her daily tasks better.",
+      "stem": "If Rani is choosing a task for herself, what should she consider first?",
       "options": [
         "Whether she is able to do the task by herself",
         "Whether her friends are also doing the same task",
@@ -134,8 +134,8 @@ window.CONTENT = {
       "difficulty": "Hard",
       "type": "mcq-single",
       "lockOptionOrder": false,
-      "scenario": "Adele, an 8-year-old girl, wants to help more at home and manage her daily tasks better.",
-      "stem": "What task should Adele pick first when she has many things to do but is unsure where to start?",
+      "scenario": "Rani, an 8-year-old girl, wants to help more at home and manage her daily tasks better.",
+      "stem": "What task should Rani pick first when she has many things to do but is unsure where to start?",
       "options": [
         "Start with the task she likes the most at that moment",
         "Start with a small task she can finish on her own",
@@ -156,8 +156,8 @@ window.CONTENT = {
       "difficulty": "Easy",
       "type": "mcq-single",
       "lockOptionOrder": false,
-      "scenario": "Aaron eats a balanced meal, drinks water throughout the day, and sleeps by 9 PM every night.",
-      "stem": "Why are balanced meals important for Aaron?",
+      "scenario": "Abhi eats a balanced meal, drinks water throughout the day, and sleeps by 9 PM every night.",
+      "stem": "Why are balanced meals important for Abhi?",
       "options": [
         "They replace the need for sleep and rest.",
         "They help him stay healthy and fight sickness.",
@@ -178,8 +178,8 @@ window.CONTENT = {
       "difficulty": "Medium",
       "type": "sequence",
       "lockOptionOrder": false,
-      "scenario": "Aaron eats a balanced meal, drinks water throughout the day, and sleeps by 9 PM every night.",
-      "stem": "Arrange Aaron’s daily routine in the correct order.",
+      "scenario": "Abhi eats a balanced meal, drinks water throughout the day, and sleeps by 9 PM every night.",
+      "stem": "Arrange Abhi’s daily routine in the correct order.",
       "options": [
         "Have a light meal in the evening",
         "Eat a balanced breakfast before school",
@@ -205,8 +205,8 @@ window.CONTENT = {
       "type": "mcq-multiple",
       "requiredCount": 2,
       "lockOptionOrder": false,
-      "scenario": "Aaron eats a balanced meal, drinks water throughout the day, and sleeps by 9 PM every night.",
-      "stem": "Which TWO habits most likely explain why Aaron performs better in school?",
+      "scenario": "Abhi eats a balanced meal, drinks water throughout the day, and sleeps by 9 PM every night.",
+      "stem": "Which TWO habits most likely explain why Abhi performs better in school?",
       "options": [
         "He hydrates to keep his body active throughout the day.",
         "He avoids all snacks to maintain a strict diet.",
@@ -295,8 +295,8 @@ window.CONTENT = {
       "difficulty": "Easy",
       "type": "mcq-single",
       "lockOptionOrder": false,
-      "scenario": "Noah is curious, loves solving puzzles, and recently joined his school’s science club.",
-      "stem": "What does Noah’s curiosity best describe?",
+      "scenario": "Rohan is curious, loves solving puzzles, and recently joined his school’s science club.",
+      "stem": "What does Rohan’s curiosity best describe?",
       "options": [
         "A personality trait",
         "A cultural tradition",
@@ -317,8 +317,8 @@ window.CONTENT = {
       "difficulty": "Medium",
       "type": "mcq-single",
       "lockOptionOrder": false,
-      "scenario": "Noah is curious, loves solving puzzles, and recently joined his school’s science club.",
-      "stem": "Why would Noah feel confident while working in the science club?",
+      "scenario": "Rohan is curious, loves solving puzzles, and recently joined his school’s science club.",
+      "stem": "Why would Rohan feel confident while working in the science club?",
       "options": [
         "Because the group shapes all his thoughts and actions",
         "Because his interests don’t match with that of the group",
@@ -339,8 +339,8 @@ window.CONTENT = {
       "difficulty": "Hard",
       "type": "mcq-single",
       "lockOptionOrder": false,
-      "scenario": "Noah is curious, loves solving puzzles, and recently joined his school’s science club.",
-      "stem": "How do Noah’s puzzle-solving skills influence his role in the science club?",
+      "scenario": "Rohan is curious, loves solving puzzles, and recently joined his school’s science club.",
+      "stem": "How do Rohan’s puzzle-solving skills influence his role in the science club?",
       "options": [
         "They become stronger through social interaction.",
         "They shape how he contributes to the group.",
@@ -361,12 +361,12 @@ window.CONTENT = {
       "difficulty": "Easy",
       "type": "mcq-single",
       "lockOptionOrder": false,
-      "scenario": "Nayla forgets her lunch at home, and her classmate Dahlia quietly shares hers without being asked.",
+      "scenario": "Nayla forgets her lunch at home, and her classmate Divya quietly shares hers without being asked.",
       "stem": "What emotion is Nayla most likely feeling?",
       "options": [
         "Pride - happy about something she achieved",
-        "Gratitude - happily surprised by Dahlia’s kindness",
-        "Love - feeling deeply connected to Dahlia"
+        "Gratitude - happily surprised by Divya’s kindness",
+        "Love - feeling deeply connected to Divya"
       ],
       "correct": [
         1
@@ -383,11 +383,11 @@ window.CONTENT = {
       "difficulty": "Medium",
       "type": "match-pairs",
       "lockOptionOrder": false,
-      "scenario": "Nayla forgets her lunch at home, and her classmate Dahlia quietly shares hers without being asked.",
+      "scenario": "Nayla forgets her lunch at home, and her classmate Divya quietly shares hers without being asked.",
       "stem": "Drag and drop the correct step under each emotion mapping label for Nayla’s situation.",
       "leftItems": [
-        "Dahlia sharing her lunch without being asked",
-        "Sense warmth and happy surprise at Dahlia’s kindness",
+        "Divya sharing her lunch without being asked",
+        "Sense warmth and happy surprise at Divya’s kindness",
         "Her chest feels light, and she is smiling",
         "‘Someone cared for me without being asked’",
         "Say thank you and return the kindness"
@@ -418,12 +418,12 @@ window.CONTENT = {
       "difficulty": "Hard",
       "type": "mcq-single",
       "lockOptionOrder": false,
-      "scenario": "Nayla forgets her lunch at home, and her classmate Dahlia quietly shares hers without being asked.",
+      "scenario": "Nayla forgets her lunch at home, and her classmate Divya quietly shares hers without being asked.",
       "stem": "Which option best shows how Nayla should use emotion mapping here?",
       "options": [
         "Notice help, feel grateful, and choose to return the kindness",
         "Notice help, feel grateful, and choose to stay quiet",
-        "Notice help, feel proud, and choose to thank Dahlia"
+        "Notice help, feel proud, and choose to thank Divya"
       ],
       "correct": [
         0

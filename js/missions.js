@@ -79,7 +79,7 @@
         [0, 1, 2].map(function (oi) {
           return '<div class="house__area' + (sel === oi ? ' is-on' : '') + '"><i class="ring"></i>' + opt(q, oi, sel === oi, label(q.options[oi])) + '</div>';
         }).join('') + '</div>' +
-        '<div class="hook" data-drop="target"><b class="hook__h">Adele’s Job</b><i class="hook__peg"></i>' +
+        '<div class="hook" data-drop="target"><b class="hook__h">Rani’s Job</b><i class="hook__peg"></i>' +
         (sel != null ? '<div class="hook__card is-new">' + esc(q.options[sel]) + '</div>' : '<div class="hook__card hook__card--empty">No job card yet</div>') + '</div></div>');
     }
     function choose(id) { App.Sound.play('place'); api.set([+id]); render(); }
@@ -93,19 +93,19 @@
     single(play, q, api, {
       cls: 'balloons',
       target: function (sel, t) {
-        return '<div class="tie">' + (sel != null ? '<i class="tie__s"></i><div class="tie__b is-new">' + obj(art[sel]) + '<span>' + esc(t) + '</span></div>' : '<div class="tie__empty">Adele is waiting<br>for a balloon</div>') + kid('adele', 'tie__kid') + '</div>';
+        return '<div class="tie">' + (sel != null ? '<i class="tie__s"></i><div class="tie__b is-new">' + obj(art[sel]) + '<span>' + esc(t) + '</span></div>' : '<div class="tie__empty">Rani is waiting<br>for a balloon</div>') + kid('adele', 'tie__kid') + '</div>';
       },
       option: function (oi) { return '<span class="balloon">' + obj(art[oi]) + label(q.options[oi]) + '</span>'; }
     });
   };
 
-  /* 3 Start Line: move Adele to a flag */
+  /* 3 Start Line: move Rani to a flag */
   M[2] = function (play, q, api) {
     var art = ['flag_heart', 'flag_basket', 'flag_feather'];
-    var tok = '<button type="button" class="token" data-drag="it" data-solo aria-label="Adele">' + kid('adele') + '</button>';
+    var tok = '<button type="button" class="token" data-drag="it" data-solo aria-label="Rani">' + kid('adele') + '</button>';
     placeOne(play, q, api, function (sel, order) {
       return '<div class="m m--start"><div class="home" data-drop="home"><b>So many tasks!</b><div class="pile"><i></i><i></i><i></i><i></i></div>' +
-        (sel == null ? tok + '<small>Drag Adele, or tap a flag</small>' : '<small>Adele is at a flag. You can still move her.</small>') + '</div>' +
+        (sel == null ? tok + '<small>Drag Rani, or tap a flag</small>' : '<small>Rani is at a flag. You can still move her.</small>') + '</div>' +
         order.map(function (oi) {
           return '<div class="lane' + (sel === oi ? ' is-on' : '') + '"' + zoneAttrs(oi, q.options[oi]) + '>' + obj(art[oi], 'lane__flag') +
             '<div class="lane__t"><p>' + esc(q.options[oi]) + '</p></div>' +
@@ -147,7 +147,7 @@
     ['pointermove', 'pointerup', 'pointercancel'].forEach(function (t) { document.addEventListener(t, follow); });
   };
 
-  /* 5 Build Aaron's Day: order the carriages */
+  /* 5 Build Abhi's Day: order the carriages */
   M[4] = function (play, q, api) {
     var art = ['soup', 'breakfast', 'sleep', 'water'], n = q.options.length, order = App.order(q, n);
     function slots() { var a = api.get(); return Array.isArray(a) && a.length === n ? a.slice() : new Array(n).fill(null); }
@@ -182,7 +182,7 @@
     var art = ['bottle', 'emptybowl', 'pillow', 'fruit'], order = App.order(q, 4);
     function render(note) {
       var a = api.get() || [];
-      paint(play, '<div class="m m--chart"><div class="chart" data-drop="target"><b>Aaron’s school star chart</b><div class="chart__in">' +
+      paint(play, '<div class="m m--chart"><div class="chart" data-drop="target"><b>Abhi’s school star chart</b><div class="chart__in">' +
         [0, 1].map(function (i) {
           return a[i] != null ? '<button type="button" class="star is-full" data-drag="' + a[i] + '" aria-label="Take off: ' + esc(q.options[a[i]]) + '">' + obj(art[a[i]]) + '<span>' + esc(q.options[a[i]]) + '</span></button>'
             : '<div class="star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 16.8l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>Sticker ' + (i + 1) + '</div>';
@@ -249,7 +249,7 @@
     single(play, q, api, {
       cls: 'machine',
       target: function (sel, t) {
-        return '<div class="printer"><div class="printer__slot"></div><div class="card"><span class="card__pic">' + kid('noah') + '</span><div><small>Science Club Card</small><b>Noah</b><p>Curious is…</p>' +
+        return '<div class="printer"><div class="printer__slot"></div><div class="card"><span class="card__pic">' + kid('noah') + '</span><div><small>Science Club Card</small><b>Rohan</b><p>Curious is…</p>' +
           '<em class="' + (sel != null ? 'is-new' : 'is-empty') + '">' + (sel != null ? esc(t) : 'Pull a lever') + '</em></div></div></div>';
       },
       option: function (oi) { return '<span class="lever"><i></i></span>' + label(q.options[oi]); }
@@ -287,7 +287,7 @@
       cls: 'robot',
       target: function (sel, t) {
         return '<div class="bot">' + obj('robot', 'bot__img') + '<div class="bot__hole">' + (sel != null ? gear(sel) : '') + '</div></div>' +
-          '<div class="bot__say">' + (sel != null ? '<small>Noah’s puzzle-solving skills</small>' + esc(t) : 'The robot needs one gear.') + '</div>';
+          '<div class="bot__say">' + (sel != null ? '<small>Rohan’s puzzle-solving skills</small>' + esc(t) : 'The robot needs one gear.') + '</div>';
       },
       option: function (oi) { return gear(oi) + label(q.options[oi]); }
     });

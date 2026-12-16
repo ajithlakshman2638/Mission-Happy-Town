@@ -95,7 +95,7 @@ small{font-size:var(--fs-small);font-weight:700;color:var(--muted)}
 .panel.is-on{border-color:var(--zone);background:#fff9e3;box-shadow:0 0 22px #ffd23f}
 .is-locked .panel.is-on,.is-locked .plan__win,.is-locked .bot__say,.is-locked .page,.is-locked .pop,.is-locked .pic{animation:glow .8s ease-in-out 2}
 
-/* ---------- 5 Build Aaron's Day ---------- */
+/* ---------- 5 Build Abhi's Day ---------- */
 .m--train{justify-content:space-between}
 .yard{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:8px;border-radius:18px;border:3px dashed var(--line);background:rgba(255,255,255,.72);min-height:172px;align-items:center}
 .yard p{grid-column:1/-1;text-align:center;font-weight:700;color:var(--ink-2)}
@@ -275,3 +275,13 @@ small{font-size:var(--fs-small);font-weight:700;color:var(--muted)}
 .map .zpin{z-index:2}.map .zpin__card{min-width:200px;padding:6px 12px 8px}
 .ground{position:absolute;left:0;right:0;bottom:26px;height:130px;display:grid;grid-template-columns:repeat(6,130px);justify-content:start;padding-left:60px;gap:14px;align-items:end;pointer-events:none}
 .ground__spot{height:44px;border-radius:50%;border:4px dashed rgba(60,35,10,.4)}.ground__spot.is-on{border:0;height:130px;border-radius:0}.ground__spot img{width:100%;height:100%;object-fit:contain}
+
+/* ---------- Grades 1 to 3: no text a child must read below 16px on the 1280px stage ---------- */
+.title-card__note{font-size:17px}
+.title-card__kicker,.topbar__kicker{font-size:15px}
+.zpin__card small{font-size:15px}.zpin__card em{font-size:16px}
+.talk__ask>span{font-size:14px}
+.pstep__label{font-size:13px}
+.m small,.home small,.plug-home small,.desk small,.card small{font-size:17px}
+.hold__m--empty{font-size:17px}
+.dlg__count{font-size:16px}

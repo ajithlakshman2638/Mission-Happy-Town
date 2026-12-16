@@ -76,7 +76,7 @@
       '<p class="title-card__p">Become a <b>Little Life Champion</b>! Visit 3 places, help 6 friends and collect 3 badges to open the Friendship Festival.</p>' +
       '<ul class="title-card__zones">' + App.ZONES.map(function (z) { return '<li>' + App.badgeSvg(z.n, true, 42) + '<span><b>' + esc(z.name) + '</b>' + esc(z.place) + '</span></li>'; }).join('') + '</ul>' +
       '<p class="title-card__note">Take your time. You can change your choice until you press the big purple button.</p></div>' +
-      img('Characters/adele.png', 'Adele', 'title-scr__char title-scr__char--a') + img('Characters/ralph.png', 'Ralph', 'title-scr__char title-scr__char--b') + '</div>';
+      img('Characters/adele.png', 'Rani', 'title-scr__char title-scr__char--a') + img('Characters/ralph.png', 'Ralph', 'title-scr__char title-scr__char--b') + '</div>';
     return { cta: function () { return { label: 'Start Adventure', go: true }; } };
   };
 

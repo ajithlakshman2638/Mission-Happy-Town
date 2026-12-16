@@ -33,10 +33,14 @@ The choices show at once, but cannot be used until the question has been read. A
 - With the sound off, the bar runs for about the same time.
 
 ## Voice
-There are 49 clips in `Assets/Audio/VO`: the story and the 18 questions.
-They are computer-made in one voice (VoiceStudio, KittenTTS). To re-record one, replace the file and keep its name,
-then raise `?v=13` in `js/core.js`. If wording changes, its clip must be made again. A clip id missing from `App.RECORDED`
-in `js/story.js` is read by the browser's own voice.
+There are 49 clips in `Assets/Audio/VO`: the story and the 18 questions, sliced from `L2_L1_LS.wav`.
+To re-record one, replace the file and keep its name, then raise `?v=16` in `js/core.js`. If wording changes,
+its clip must be made again. A clip id missing from `App.RECORDED` in `js/story.js` is read by the browser's
+own voice.
+
+## Names
+The names follow the L1_LS tab of the question sheet: Rani, Abhi, Sam, Rohan, Nayla (with Divya) and Ralph.
+The art and clip file names still use the earlier names (`adele`, `aaron`, `noah`), which the learner never sees.
 
 ## Artwork
 Made with Codex to match the sample's style. Reused from the sample: the coordinator, the festival,

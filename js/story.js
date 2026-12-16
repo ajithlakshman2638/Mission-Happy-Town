@@ -20,10 +20,10 @@
 
   App.CHARS = {
     coordinator: { name: 'Coordinator', gender: 'female', pitch: 1.0, rate: 0.92, img: 'Characters/coordinator.png', scene: 'Scenes/gate.jpg', place: 'Town Gate' },
-    adele:  { name: 'Adele', gender: 'female', pitch: 1.3, rate: 0.95, img: 'Characters/adele.png', scene: 'Scenes/house.jpg', place: 'Adele’s House', stall: 'Objects/stall_arch.png', stallName: 'Welcome arch' },
-    aaron:  { name: 'Aaron', gender: 'male', pitch: 1.2, rate: 0.97, img: 'Characters/aaron.png', scene: 'Scenes/kitchen.jpg', place: 'Aaron’s Home', stall: 'Objects/stall_drum.png', stallName: 'Parade drum' },
+    adele:  { name: 'Rani', gender: 'female', pitch: 1.3, rate: 0.95, img: 'Characters/adele.png', scene: 'Scenes/house.jpg', place: 'Rani’s House', stall: 'Objects/stall_arch.png', stallName: 'Welcome arch' },
+    aaron:  { name: 'Abhi', gender: 'male', pitch: 1.2, rate: 0.97, img: 'Characters/aaron.png', scene: 'Scenes/kitchen.jpg', place: 'Abhi’s Home', stall: 'Objects/stall_drum.png', stallName: 'Parade drum' },
     sam:    { name: 'Sam', gender: 'male', pitch: 1.25, rate: 0.97, img: 'Characters/sam.png', scene: 'Scenes/pool.jpg', place: 'Swimming Pool', stall: 'Objects/stall_splash.png', stallName: 'Splash stall' },
-    noah:   { name: 'Noah', gender: 'male', pitch: 1.15, rate: 0.95, img: 'Characters/noah.png', scene: 'Scenes/learning_lab.jpg', place: 'Science Club', stall: 'Objects/stall_puzzle.png', stallName: 'Puzzle booth' },
+    noah:   { name: 'Rohan', gender: 'male', pitch: 1.15, rate: 0.95, img: 'Characters/noah.png', scene: 'Scenes/learning_lab.jpg', place: 'Science Club', stall: 'Objects/stall_puzzle.png', stallName: 'Puzzle booth' },
     nayla:  { name: 'Nayla', gender: 'female', pitch: 1.25, rate: 0.93, img: 'Characters/nayla.png', scene: 'Scenes/lunch.jpg', place: 'Lunch Area', stall: 'Objects/stall_picnic.png', stallName: 'Picnic stall' },
     ralph:  { name: 'Ralph', gender: 'male', pitch: 1.2, rate: 0.97, img: 'Characters/ralph.png', scene: 'Scenes/media_centre.jpg', place: 'School Library', stall: 'Objects/stall_story.png', stallName: 'Story tent' }
   };
@@ -42,7 +42,7 @@
       "char": "adele",
       "cta": "Hang Job Card",
       "say": "I want to help more at home!",
-      "ask": "Which task is the most suitable for Adele?",
+      "ask": "Which task is the most suitable for Rani?",
       "guide": "Tap ONE place in the house."
     },
     {
@@ -51,8 +51,8 @@
       "char": "adele",
       "cta": "Think First!",
       "say": "There are so many tasks I could choose!",
-      "ask": "What should Adele consider first when she chooses a task?",
-      "guide": "Catch ONE balloon and tie it to Adele’s hand."
+      "ask": "What should Rani consider first when she chooses a task?",
+      "guide": "Catch ONE balloon and tie it to Rani’s hand."
     },
     {
       "title": "Start Line",
@@ -60,8 +60,8 @@
       "char": "adele",
       "cta": "Ready, Set, Go!",
       "say": "I have lots to do. Where do I start?",
-      "ask": "Which task should Adele pick first?",
-      "guide": "Move Adele to ONE start flag."
+      "ask": "Which task should Rani pick first?",
+      "guide": "Move Rani to ONE start flag."
     },
     {
       "title": "Healthy Power Station",
@@ -69,16 +69,16 @@
       "char": "aaron",
       "cta": "Power On",
       "say": "I eat a balanced meal every day.",
-      "ask": "Why are balanced meals important for Aaron?",
+      "ask": "Why are balanced meals important for Abhi?",
       "guide": "Plug the meal cable into ONE panel."
     },
     {
-      "title": "Build Aaron’s Day",
-      "short": "Aaron’s Day",
+      "title": "Build Abhi’s Day",
+      "short": "Abhi’s Day",
       "char": "aaron",
       "cta": "Start the Train",
       "say": "Help me put my day in order!",
-      "ask": "What is the correct order of Aaron’s day?",
+      "ask": "What is the correct order of Abhi’s day?",
       "guide": "Hook the carriages onto places 1 to 4."
     },
     {
@@ -123,7 +123,7 @@
       "char": "noah",
       "cta": "Print Card",
       "say": "I’m curious about how everything works!",
-      "ask": "What does Noah’s curiosity best describe?",
+      "ask": "What does Rohan’s curiosity best describe?",
       "guide": "Pull ONE lever to print the card."
     },
     {
@@ -132,8 +132,8 @@
       "char": "noah",
       "cta": "Complete Puzzle",
       "say": "I feel good working with my science club.",
-      "ask": "Why would Noah feel confident in the science club?",
-      "guide": "Fit ONE puzzle piece into Noah’s picture."
+      "ask": "Why would Rohan feel confident in the science club?",
+      "guide": "Fit ONE puzzle piece into Rohan’s picture."
     },
     {
       "title": "Robot Gear",
@@ -141,7 +141,7 @@
       "char": "noah",
       "cta": "Start Robot",
       "say": "I love solving puzzles, and our club is building a robot!",
-      "ask": "How do Noah’s puzzle-solving skills influence his role in the club?",
+      "ask": "How do Rohan’s puzzle-solving skills influence his role in the club?",
       "guide": "Put ONE gear into the robot."
     },
     {
@@ -149,7 +149,7 @@
       "short": "Mirror",
       "char": "nayla",
       "cta": "Show Feeling",
-      "say": "I forgot my lunch. Dahlia shared hers, and I didn’t even ask!",
+      "say": "I forgot my lunch. Divya shared hers, and I didn’t even ask!",
       "ask": "What emotion is Nayla most likely feeling?",
       "guide": "Hold up ONE mirror for Nayla."
     },
@@ -212,28 +212,28 @@
     "map": {
       "who": "coordinator",
       "lines": [
-        "First stop: Healthy Home! Adele and Aaron are waiting for you.",
-        "Next stop: Talent Academy! Sam and Noah need you.",
+        "First stop: Healthy Home! Rani and Abhi are waiting for you.",
+        "Next stop: Talent Academy! Sam and Rohan need you.",
         "Last stop: Kindness Corner! Nayla and Ralph are there."
       ]
     },
     "adele_in": {
       "who": "adele",
       "lines": [
-        "Hi, Champion! I’m Adele, and I’m eight. I want to help more at home.",
+        "Hi, Champion! I’m Rani, and I’m eight. I want to help more at home.",
         "I want to manage my daily tasks better too. Then I can put up the welcome arch!"
       ]
     },
     "adele_out": {
       "who": "adele",
       "lines": [
-        "Thank you, Champion! I’m off to put up the arch. Aaron lives next door."
+        "Thank you, Champion! I’m off to put up the arch. Abhi lives next door."
       ]
     },
     "aaron_in": {
       "who": "aaron",
       "lines": [
-        "Hi, I’m Aaron! I eat a balanced meal, drink water all day and sleep by 9 every night.",
+        "Hi, I’m Abhi! I eat a balanced meal, drink water all day and sleep by 9 every night.",
         "Today I’m playing the parade drum. Can we look at my day together first?"
       ]
     },
@@ -261,13 +261,13 @@
     "sam_out": {
       "who": "sam",
       "lines": [
-        "Thanks, Champion! I’ll fill the splash stall. Noah is in the science club."
+        "Thanks, Champion! I’ll fill the splash stall. Rohan is in the science club."
       ]
     },
     "noah_in": {
       "who": "noah",
       "lines": [
-        "Hello! I’m Noah. I’m curious, I love puzzles, and I just joined the science club.",
+        "Hello! I’m Rohan. I’m curious, I love puzzles, and I just joined the science club.",
         "I’m opening a puzzle booth today. Help me finish my club profile first!"
       ]
     },
@@ -281,13 +281,13 @@
       "who": "nayla",
       "lines": [
         "Hi, I’m Nayla. I forgot my lunch at home today.",
-        "My classmate Dahlia quietly shared hers. Can you help me understand how I feel?"
+        "My classmate Divya quietly shared hers. Can you help me understand how I feel?"
       ]
     },
     "nayla_out": {
       "who": "nayla",
       "lines": [
-        "Thanks, Champion! Dahlia and I will set up the picnic stall."
+        "Thanks, Champion! Divya and I will set up the picnic stall."
       ]
     },
     "ralph_in": {
